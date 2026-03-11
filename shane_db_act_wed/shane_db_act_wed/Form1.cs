@@ -40,13 +40,15 @@ namespace shane_db_act_wed
 
                 cmd.Dispose();
 
-                if (count == 0)
+                if (count == 1)
                 {
-                    MessageBox.Show("Incorrect Username or Password");
+                    MessageBox.Show("Login Successfully");
+                    new frmDashboard().Show();
+                    this.Hide();
                 }
                 else
                 {
-                    MessageBox.Show("Login Successfully");
+                    MessageBox.Show("Incorrect Username or Password");
                 }
             }
             catch

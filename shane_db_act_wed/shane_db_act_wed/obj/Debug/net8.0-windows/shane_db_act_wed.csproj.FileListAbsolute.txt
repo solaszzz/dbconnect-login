@@ -29,3 +29,6 @@ C:\Users\CL2~PC33\source\repos\shane_db_act_wed\shane_db_act_wed\bin\Debug\net8.
 C:\Users\CL2~PC33\source\repos\shane_db_act_wed\shane_db_act_wed\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
 C:\Users\CL2~PC33\source\repos\shane_db_act_wed\shane_db_act_wed\obj\Debug\net8.0-windows\shane_db_act_wed.csproj.AssemblyReference.cache
 C:\Users\CL2~PC33\source\repos\shane_db_act_wed\shane_db_act_wed\obj\Debug\net8.0-windows\shane_db.CF3A6532.Up2Date
+C:\Users\CL2~PC33\source\repos\shane_db_act_wed\shane_db_act_wed\obj\Debug\net8.0-windows\shane_db_act_wed.frmDashboard.resources
+C:\Users\CL2~PC33\source\repos\shane_db_act_wed\shane_db_act_wed\obj\Debug\net8.0-windows\shane_db_act_wed.Properties.Resources.resources
+C:\Users\CL2~PC33\source\repos\shane_db_act_wed\shane_db_act_wed\obj\Debug\net8.0-windows\shane_db_act_wed.frmRegistration.resources
